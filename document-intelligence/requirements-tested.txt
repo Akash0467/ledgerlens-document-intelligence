@@ -1,0 +1,17 @@
+# Exact direct package versions used in the recorded Linux run.
+fastapi==0.141.1
+uvicorn==0.52.1
+python-multipart==0.0.32
+pydantic==2.13.4
+httpx[socks]==0.28.1
+PyMuPDF==1.26.6
+Pillow==13.0.0
+pytesseract==0.3.13
+pandas==2.2.3
+openpyxl==3.1.5
+xlrd==2.0.1
+numpy==2.3.5
+scikit-learn==1.8.0
+pytest==9.2.0
+reportlab==4.4.9
+xlwt==1.3.0

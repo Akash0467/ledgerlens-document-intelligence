@@ -1,0 +1,172 @@
+INFO:     Started server process [7]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:57563 (Press CTRL+C to quit)
+INFO:     127.0.0.1:38406 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2329be72ffc44983a33ed6506937fef1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/39169d27030d4b558f041bd0abbe8217 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b331d157e9d64dab825a0c29c1e18529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2fa27771c9b24604a90a1ae6fbeccc90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fb3d9deae7f943b88b818f835e1ca89d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/c3c10135222a489199636d7596cd77e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/c3c10135222a489199636d7596cd77e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/c3c10135222a489199636d7596cd77e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/c3c10135222a489199636d7596cd77e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/c3c10135222a489199636d7596cd77e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/2d52c12215724d95bf8739408e145743 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/09c2774d50ae4c7fb878c9c361e88864 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/09c2774d50ae4c7fb878c9c361e88864 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/09c2774d50ae4c7fb878c9c361e88864 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/09c2774d50ae4c7fb878c9c361e88864 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/09c2774d50ae4c7fb878c9c361e88864 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/709c4bc75a794ca484402c223becbdd3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/709c4bc75a794ca484402c223becbdd3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/709c4bc75a794ca484402c223becbdd3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/709c4bc75a794ca484402c223becbdd3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/7131708e2d4c4897b1bf1dd06b830502 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/7131708e2d4c4897b1bf1dd06b830502 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/7131708e2d4c4897b1bf1dd06b830502 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/7131708e2d4c4897b1bf1dd06b830502 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/7131708e2d4c4897b1bf1dd06b830502 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/1e5bde4a88384c0b9d403a138bec7668 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/1e5bde4a88384c0b9d403a138bec7668 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/1e5bde4a88384c0b9d403a138bec7668 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/1e5bde4a88384c0b9d403a138bec7668 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/1e5bde4a88384c0b9d403a138bec7668 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/4d4c489807cf4bad8f164abf26a182f0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/38561612220c4e1e93bb091fd7999942 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/38561612220c4e1e93bb091fd7999942 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/38561612220c4e1e93bb091fd7999942 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/38561612220c4e1e93bb091fd7999942 HTTP/1.1" 200 OK
+ERROR:__main__:Document processing failed: 38561612220c4e1e93bb091fd7999942
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3023, in __init__
+    doc = mupdf.fz_open_document(filename)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/mupdf.py", line 49157, in fz_open_document
+    return _mupdf.fz_open_document(filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pymupdf.mupdf.FzErrorFormat: code=7: no objects found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/worker.py", line 42, in process
+    for n,page in enumerate(pages(path,doc['extension'])):
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/parsing.py", line 86, in pages
+    with fitz.open(path) as doc:
+         ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3026, in __init__
+    raise FileDataError(f'Failed to open file {filename!r}.') from e
+pymupdf.FileDataError: Failed to open file '/tmp/ledgerlens-eval-575bujeu/uploads/38561612220c4e1e93bb091fd7999942.pdf'.
+INFO:     127.0.0.1:38406 - "GET /api/documents/38561612220c4e1e93bb091fd7999942 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/fc7cb6e90a214273b8c2347317ff7b58 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fc7cb6e90a214273b8c2347317ff7b58 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fc7cb6e90a214273b8c2347317ff7b58 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fc7cb6e90a214273b8c2347317ff7b58 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/fc7cb6e90a214273b8c2347317ff7b58 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/b05cf21d7a6345bcb7f714f25b644537 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b05cf21d7a6345bcb7f714f25b644537 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b05cf21d7a6345bcb7f714f25b644537 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b05cf21d7a6345bcb7f714f25b644537 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/b05cf21d7a6345bcb7f714f25b644537 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/ca5dc641a2e2417c9667597842b6746b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/ca5dc641a2e2417c9667597842b6746b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/ca5dc641a2e2417c9667597842b6746b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/ca5dc641a2e2417c9667597842b6746b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/ca5dc641a2e2417c9667597842b6746b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/d11f1cbe2bac41e0a393abb089511045 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/d11f1cbe2bac41e0a393abb089511045 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/d11f1cbe2bac41e0a393abb089511045 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/d11f1cbe2bac41e0a393abb089511045 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/d11f1cbe2bac41e0a393abb089511045 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38406 - "GET /api/documents/f4a20c12c4f04822b42d8dfa0ae8aeee HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7]

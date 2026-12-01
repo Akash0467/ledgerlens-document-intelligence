@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "page_errors": [],
+  "mobile_horizontal_overflow": false,
+  "checks": [
+    "login",
+    "batch upload",
+    "background progress",
+    "real OCR source",
+    "validation error",
+    "audited correction",
+    "cross PDF/Excel verification",
+    "semantic search",
+    "failed-job retry",
+    "mobile viewport"
+  ],
+  "video": "docs/walkthrough.mp4"
+}

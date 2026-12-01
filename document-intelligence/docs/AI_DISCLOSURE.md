@@ -1,0 +1,13 @@
+# AI-assisted development disclosure
+
+This assessment implementation was created with substantial AI assistance from ChatGPT/Codex at the candidate's request. The assistant generated application code, UI, automated tests, synthetic fixtures, evaluation scripts and documentation, and executed checks in the build environment. The candidate should review, run and understand the implementation before presenting it and should not claim independent authorship or prior AI engineering experience not actually held.
+
+Runtime extraction can use the configurable OpenAI-compatible chat completions interface with provider-specific structured extraction: strict JSON Schema for OpenAI, and prompt-guided JSON object mode plus local validation for Groq. The exact runtime prompt is PROMPT in app/extraction.py. It tells the model to treat input as untrusted, extract only explicit facts, return nulls for uncertain/missing scalar values, preserve decimal values as strings, and avoid calculating or inventing missing data. Source pages are set by the server. Extraction output is validated independently of the model.
+
+Development instructions included: implement the supplied AI Document Intelligence assessment, preserve missing values, process all specified file types, build a React workspace, make processing independent of the browser, implement cross-verification, and measure actual tests/metrics without invented results.
+
+The packaged evaluation ran LOCAL RULE extraction, not a language model. The build environment did not call a provider with a real credential. The candidate subsequently supplied screenshots of successful live Groq extraction on nine synthetic files; see evaluation/GROQ_RUNTIME_OBSERVATIONS.md. OpenAI extraction and neural embeddings remain unverified live. Automated provider checks mock HTTP responses and validate request schema/response handling; they do not establish real LLM accuracy or availability. Local semantic search uses LSI and a small explicit concept list. No trained neural model is bundled.
+
+Synthetic invoice fixtures are generated locally without personal/client data. Evaluation figures apply only to those disclosed layouts. The 1000-page test uses digitally generated continuation pages; it is not an OCR throughput test.
+
+Groq format compatibility work added explicit root-object/schema instructions, finite local validation, bounded JSON format retries, and a review flag for normalized single-invoice envelopes. The exact final system prompt is assembled in ai_extract in addition to the base PROMPT constant. Provider error handling never accepts failed_generation content as a successful result.

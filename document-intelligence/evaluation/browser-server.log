@@ -1,0 +1,111 @@
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:56697 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59548 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/config HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59556 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "POST /api/documents HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:59564 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59564 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59564 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59564 - "GET /api/stats HTTP/1.1" 200 OK
+ERROR:__main__:Document processing failed: 58e5e950112e418e82cb0dfef03a0d90
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3023, in __init__
+    doc = mupdf.fz_open_document(filename)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/mupdf.py", line 49157, in fz_open_document
+    return _mupdf.fz_open_document(filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pymupdf.mupdf.FzErrorFormat: code=7: no objects found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/worker.py", line 42, in process
+    for n,page in enumerate(pages(path,doc['extension'])):
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/parsing.py", line 83, in pages
+    with fitz.open(path) as doc:
+         ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3026, in __init__
+    raise FileDataError(f'Failed to open file {filename!r}.') from e
+pymupdf.FileDataError: Failed to open file '/tmp/ledgerlens-browser-mmvyhjgu/uploads/58e5e950112e418e82cb0dfef03a0d90.pdf'.
+INFO:     127.0.0.1:59564 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/2ef9938178494a7db8a46a02b5105a2f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/2ef9938178494a7db8a46a02b5105a2f/text?page=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents/2ef9938178494a7db8a46a02b5105a2f/preview?page=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "PATCH /api/documents/2ef9938178494a7db8a46a02b5105a2f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "POST /api/compare HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/84c73a5c3f6646058b97631a21266cc4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/84c73a5c3f6646058b97631a21266cc4/text?page=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/84c73a5c3f6646058b97631a21266cc4/preview?page=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=healthcare%20bills&status=&mode=semantic&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=healthcare%20bills&status=&mode=semantic&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/58e5e950112e418e82cb0dfef03a0d90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "POST /api/documents/58e5e950112e418e82cb0dfef03a0d90/retry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/58e5e950112e418e82cb0dfef03a0d90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+ERROR:__main__:Document processing failed: 58e5e950112e418e82cb0dfef03a0d90
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3023, in __init__
+    doc = mupdf.fz_open_document(filename)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/mupdf.py", line 49157, in fz_open_document
+    return _mupdf.fz_open_document(filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pymupdf.mupdf.FzErrorFormat: code=7: no objects found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/worker.py", line 42, in process
+    for n,page in enumerate(pages(path,doc['extension'])):
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5126366353c6/document-intelligence/app/parsing.py", line 83, in pages
+    with fitz.open(path) as doc:
+         ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/__init__.py", line 3026, in __init__
+    raise FileDataError(f'Failed to open file {filename!r}.') from e
+pymupdf.FileDataError: Failed to open file '/tmp/ledgerlens-browser-mmvyhjgu/uploads/58e5e950112e418e82cb0dfef03a0d90.pdf'.
+INFO:     127.0.0.1:59556 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/documents/58e5e950112e418e82cb0dfef03a0d90 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59556 - "GET /api/documents?q=&status=&mode=keyword&offset=0 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8]

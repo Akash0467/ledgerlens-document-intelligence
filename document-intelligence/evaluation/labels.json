@@ -1,0 +1,430 @@
+[
+  {
+    "file": "01-digital-invoice.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0001",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "02-scanned-invoice.png",
+    "invoices": [
+      {
+        "invoice_number": "INV-0002",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "03-photo-invoice.jpg",
+    "invoices": [
+      {
+        "invoice_number": "INV-0003",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "04-multipage-invoices.tiff",
+    "invoices": [
+      {
+        "invoice_number": "INV-0004",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0005",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Greenfield Grocery",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "05-scanned-invoice.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0006",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "06-multiple-invoices.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0007",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0008",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Harbor Delivery Services",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "07-multiple-sheets.xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-0009",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-0010",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Cedar Electronics",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "08-legacy-invoice.xls",
+    "invoices": [
+      {
+        "invoice_number": "INV-0011",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "09-invoice.csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-0012",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "10-incorrect-total.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0013",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "125.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "11-missing-fields.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0014",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": null,
+        "subtotal": "100.00",
+        "tax": null,
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "12-low-contrast.png",
+    "invoices": [
+      {
+        "invoice_number": "INV-0015",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "13-corrupted.pdf",
+    "invoices": [],
+    "expect_success": false
+  },
+  {
+    "file": "14-non-invoice.pdf",
+    "invoices": [],
+    "expect_success": true
+  },
+  {
+    "file": "15-duplicate-original.pdf",
+    "invoices": [
+      {
+        "invoice_number": "INV-0016",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "16-duplicate-copy.xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-0016",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Medical gloves",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ]
+      }
+    ],
+    "expect_success": true
+  },
+  {
+    "file": "17-invoice-register.csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-0017",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Northstar Medical Supplies",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": []
+      },
+      {
+        "invoice_number": "INV-0018",
+        "invoice_date": "2026-11-25",
+        "supplier_name": "Riverside Transport",
+        "customer_name": "Cottage Care Services",
+        "subtotal": "100.00",
+        "tax": "10.00",
+        "total": "110.00",
+        "currency": "BDT",
+        "line_items": []
+      }
+    ],
+    "expect_success": true
+  }
+]

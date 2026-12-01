@@ -1,0 +1,12 @@
+INVOICE
+Invoice Number,INV-0012
+Invoice Date,2026-11-25
+Supplier,Northstar Medical Supplies
+Customer,Cottage Care Services
+Subtotal,100.00
+Tax,10.00
+Total,110.00
+Currency,BDT
+""
+Description,Quantity,Unit Price,Amount
+Medical gloves,2,50.00,100.00
